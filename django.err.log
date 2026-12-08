@@ -1,0 +1,216 @@
+[08/Dec/2026 11:01:28] "GET / HTTP/1.1" 200 1395
+[08/Dec/2026 11:01:28,212] - Broken pipe from ('127.0.0.1', 49991)
+[08/Dec/2026 11:01:35] "GET / HTTP/1.1" 200 1395
+[08/Dec/2026 11:01:35] "GET /api/rest/rest-check/ HTTP/1.1" 200 98
+[08/Dec/2026 11:01:36] "GET /static/main-b85d097ec00c01694399.js HTTP/1.1" 200 15336
+[08/Dec/2026 11:01:36,061] - Broken pipe from ('127.0.0.1', 49997)
+Not Found: /health
+WARNING  [2026-12-08 11:01:39,899] [0ed5d9d676644ccc8e1430300d305c72] django.request: Not Found: /health
+[08/Dec/2026 11:01:39] "GET /health HTTP/1.1" 404 1173
+[08/Dec/2026 11:01:52] "GET / HTTP/1.1" 200 774
+[08/Dec/2026 11:01:52] "GET /static/main-b85d097ec00c01694399.css HTTP/1.1" 200 18471
+[08/Dec/2026 11:01:52] "GET /static/main-b85d097ec00c01694399.js HTTP/1.1" 200 15336
+[08/Dec/2026 11:01:52] "GET /jsreverse/ HTTP/1.1" 200 1517
+[08/Dec/2026 11:01:52] "GET /static/570-582233ac5b13c09f45cb.js HTTP/1.1" 200 421165
+[08/Dec/2026 11:01:52] "GET /static/1561b91d7b75f3ca2814.png HTTP/1.1" 200 15390
+[08/Dec/2026 11:01:52] "GET /api/rest/rest-check/ HTTP/1.1" 200 98
+[08/Dec/2026 11:01:52] "GET /static/4c677b78d12c96ea7add.png HTTP/1.1" 200 16735
+[08/Dec/2026 11:01:52] "GET / HTTP/1.1" 200 806
+[08/Dec/2026 11:02:08] "GET / HTTP/1.1" 200 1395
+[08/Dec/2026 11:02:08,764] - Broken pipe from ('127.0.0.1', 58683)
+Not Found: /health
+WARNING  [2026-12-08 11:02:09,913] [3f2c1f14eca34e58972bbe1f4cf56869] django.request: Not Found: /health
+[08/Dec/2026 11:02:09] "GET /health HTTP/1.1" 404 1213
+Not Found: /health
+WARNING  [2026-12-08 11:02:39,928] [08818f40945f4dc88d9bf8562dab45bf] django.request: Not Found: /health
+[08/Dec/2026 11:02:39] "GET /health HTTP/1.1" 404 1211
+Not Found: /health
+WARNING  [2026-12-08 11:03:09,940] [1ba6d0b68e9344ed8b084ae3d5025134] django.request: Not Found: /health
+[08/Dec/2026 11:03:09] "GET /health HTTP/1.1" 404 1191
+Not Found: /health
+WARNING  [2026-12-08 11:03:39,953] [4f177be902a34b05951344f65bb44479] django.request: Not Found: /health
+[08/Dec/2026 11:03:39] "GET /health HTTP/1.1" 404 1210
+Not Found: /health
+WARNING  [2026-12-08 11:04:09,967] [beaf28ccf8c44dd69685925cff187339] django.request: Not Found: /health
+[08/Dec/2026 11:04:09] "GET /health HTTP/1.1" 404 1182
+Not Found: /health
+WARNING  [2026-12-08 11:04:39,981] [35f65678fb304c428117b0c6892dfea6] django.request: Not Found: /health
+[08/Dec/2026 11:04:39] "GET /health HTTP/1.1" 404 1210
+Not Found: /health
+WARNING  [2026-12-08 11:05:09,995] [c612a2edf368411a90959912437cf304] django.request: Not Found: /health
+[08/Dec/2026 11:05:09] "GET /health HTTP/1.1" 404 1192
+[08/Dec/2026 11:05:30] "GET / HTTP/1.1" 200 800
+[08/Dec/2026 11:05:30] "GET /jsreverse/ HTTP/1.1" 200 1532
+[08/Dec/2026 11:05:30] "GET /static/main-b85d097ec00c01694399.css HTTP/1.1" 200 18471
+[08/Dec/2026 11:05:30] "GET /static/main-b85d097ec00c01694399.js HTTP/1.1" 200 15336
+[08/Dec/2026 11:05:30] "GET /static/570-582233ac5b13c09f45cb.js HTTP/1.1" 200 421165
+[08/Dec/2026 11:05:30] "GET /static/1561b91d7b75f3ca2814.png HTTP/1.1" 200 15390
+[08/Dec/2026 11:05:30] "GET /static/4c677b78d12c96ea7add.png HTTP/1.1" 200 16735
+[08/Dec/2026 11:05:30] "GET /api/rest/rest-check/ HTTP/1.1" 200 98
+[08/Dec/2026 11:05:30] "GET / HTTP/1.1" 200 782
+Not Found: /health
+WARNING  [2026-12-08 11:05:40,008] [0c8b53bda1f3406dace3c26c23c3c944] django.request: Not Found: /health
+[08/Dec/2026 11:05:40] "GET /health HTTP/1.1" 404 1200
+Not Found: /health
+WARNING  [2026-12-08 11:06:10,021] [77e6140f91ff4a62953527ebc20ecfc2] django.request: Not Found: /health
+[08/Dec/2026 11:06:10] "GET /health HTTP/1.1" 404 1188
+Not Found: /health
+WARNING  [2026-12-08 11:06:40,034] [eca3080bc8574eb8854db481b07223a1] django.request: Not Found: /health
+[08/Dec/2026 11:06:40] "GET /health HTTP/1.1" 404 1203
+Not Found: /health
+WARNING  [2026-12-08 11:07:10,063] [1676ace2c33d4c17850bd6e572747e6a] django.request: Not Found: /health
+[08/Dec/2026 11:07:10] "GET /health HTTP/1.1" 404 1167
+Not Found: /health
+WARNING  [2026-12-08 11:07:40,073] [7b72f9bbcf334e8fa922837f153fbd0f] django.request: Not Found: /health
+[08/Dec/2026 11:07:40] "GET /health HTTP/1.1" 404 1204
+Not Found: /health
+WARNING  [2026-12-08 11:08:10,118] [2ab0d817f9e74e64b9de625ed0e3284b] django.request: Not Found: /health
+[08/Dec/2026 11:08:10] "GET /health HTTP/1.1" 404 1144
+Not Found: /health
+WARNING  [2026-12-08 11:08:40,132] [160eff194b274633aa6a6bae14053c7b] django.request: Not Found: /health
+[08/Dec/2026 11:08:40] "GET /health HTTP/1.1" 404 1120
+Not Found: /health
+WARNING  [2026-12-08 11:09:10,144] [d7aaf44e74054ee2a3ea005a0475a346] django.request: Not Found: /health
+[08/Dec/2026 11:09:10] "GET /health HTTP/1.1" 404 1166
+Not Found: /health
+WARNING  [2026-12-08 11:09:40,160] [341189d023f247798ee3cea94badba7a] django.request: Not Found: /health
+[08/Dec/2026 11:09:40] "GET /health HTTP/1.1" 404 1124
+Not Found: /health
+WARNING  [2026-12-08 11:10:10,173] [edcdf646be584f9eaac16495a3903cd8] django.request: Not Found: /health
+[08/Dec/2026 11:10:10] "GET /health HTTP/1.1" 404 1152
+Not Found: /health
+WARNING  [2026-12-08 11:10:40,187] [a5a89c2d253a4d74bec6c70f6b088ce4] django.request: Not Found: /health
+[08/Dec/2026 11:10:40] "GET /health HTTP/1.1" 404 1212
+Not Found: /health
+WARNING  [2026-12-08 11:11:10,195] [76c4880844a943e6a0e4cbd5406bb796] django.request: Not Found: /health
+[08/Dec/2026 11:11:10] "GET /health HTTP/1.1" 404 1149
+Not Found: /health
+WARNING  [2026-12-08 11:11:40,213] [ddfdd375cb2840b5ae447e0d413d6674] django.request: Not Found: /health
+[08/Dec/2026 11:11:40] "GET /health HTTP/1.1" 404 1129
+Not Found: /health
+WARNING  [2026-12-08 11:12:10,224] [4f9c75669ece45e688eecaa75f6d9445] django.request: Not Found: /health
+[08/Dec/2026 11:12:10] "GET /health HTTP/1.1" 404 1211
+[08/Dec/2026 11:12:25] "GET / HTTP/1.1" 200 803
+Not Found: /health
+WARNING  [2026-12-08 11:12:40,237] [b611a5a6493244a48b68ff2769330767] django.request: Not Found: /health
+[08/Dec/2026 11:12:40] "GET /health HTTP/1.1" 404 1151
+Not Found: /health
+WARNING  [2026-12-08 11:13:10,247] [72ee56cfae0f4f3abc8c5919cc469ce7] django.request: Not Found: /health
+[08/Dec/2026 11:13:10] "GET /health HTTP/1.1" 404 1187
+Not Found: /health
+WARNING  [2026-12-08 11:13:40,259] [ee51a31255004a96a53821597de3ad11] django.request: Not Found: /health
+[08/Dec/2026 11:13:40] "GET /health HTTP/1.1" 404 1217
+Not Found: /health
+WARNING  [2026-12-08 11:14:10,267] [83258018afb34f4aa80dbeeb64de36e1] django.request: Not Found: /health
+[08/Dec/2026 11:14:10] "GET /health HTTP/1.1" 404 1151
+Not Found: /health
+WARNING  [2026-12-08 11:14:40,276] [286dadf542274db6b79008fa054e57a7] django.request: Not Found: /health
+[08/Dec/2026 11:14:40] "GET /health HTTP/1.1" 404 1196
+Not Found: /health
+WARNING  [2026-12-08 11:15:10,284] [682755f9d504419989ae80884763b06f] django.request: Not Found: /health
+[08/Dec/2026 11:15:10] "GET /health HTTP/1.1" 404 1173
+Not Found: /health
+WARNING  [2026-12-08 11:15:40,294] [dadddda8df934403af0701157d6bef4f] django.request: Not Found: /health
+[08/Dec/2026 11:15:40] "GET /health HTTP/1.1" 404 1193
+Not Found: /health
+WARNING  [2026-12-08 11:16:10,302] [12f31069e67340c18cc6bc23d107781f] django.request: Not Found: /health
+[08/Dec/2026 11:16:10] "GET /health HTTP/1.1" 404 1185
+Not Found: /health
+WARNING  [2026-12-08 11:16:40,314] [e07a4d08b78a4ea5a50c0bc4fb54e324] django.request: Not Found: /health
+[08/Dec/2026 11:16:40] "GET /health HTTP/1.1" 404 1138
+Not Found: /health
+WARNING  [2026-12-08 11:17:10,324] [fac565a13b1b4b52a8167ef3ec3850b3] django.request: Not Found: /health
+[08/Dec/2026 11:17:10] "GET /health HTTP/1.1" 404 1207
+Not Found: /health
+WARNING  [2026-12-08 11:17:40,332] [8623487fb69944b19409d7af6456deef] django.request: Not Found: /health
+[08/Dec/2026 11:17:40] "GET /health HTTP/1.1" 404 1212
+Not Found: /health
+WARNING  [2026-12-08 11:18:10,343] [a9f994bc6a974eb4a01cc641b1cbbdf6] django.request: Not Found: /health
+[08/Dec/2026 11:18:10] "GET /health HTTP/1.1" 404 1190
+Not Found: /health
+WARNING  [2026-12-08 11:18:40,351] [3e9834e4571f476d8bb356b693e81981] django.request: Not Found: /health
+[08/Dec/2026 11:18:40] "GET /health HTTP/1.1" 404 1131
+Not Found: /health
+WARNING  [2026-12-08 11:19:10,358] [35e48bfa625d4284a06fea06a16f1cb7] django.request: Not Found: /health
+[08/Dec/2026 11:19:10] "GET /health HTTP/1.1" 404 1158
+Not Found: /health
+WARNING  [2026-12-08 11:19:40,370] [42c372e8636a40bf8bd14f7c1d2ae5c4] django.request: Not Found: /health
+[08/Dec/2026 11:19:40] "GET /health HTTP/1.1" 404 1208
+Not Found: /health
+WARNING  [2026-12-08 11:20:10,381] [3fe29f411b9d4f308ad3d14f942060d5] django.request: Not Found: /health
+[08/Dec/2026 11:20:10] "GET /health HTTP/1.1" 404 1133
+Not Found: /health
+WARNING  [2026-12-08 11:20:40,389] [1fe1228853c3490eac32531ea3e883a5] django.request: Not Found: /health
+[08/Dec/2026 11:20:40] "GET /health HTTP/1.1" 404 1212
+Not Found: /health
+WARNING  [2026-12-08 11:21:10,402] [3ce555d0a5fb481181451e05b190b2c1] django.request: Not Found: /health
+[08/Dec/2026 11:21:10] "GET /health HTTP/1.1" 404 1197
+Not Found: /health
+WARNING  [2026-12-08 11:21:40,413] [4a0ac0f4fa7347c892d270a49fc1caf6] django.request: Not Found: /health
+[08/Dec/2026 11:21:40] "GET /health HTTP/1.1" 404 1127
+Not Found: /health
+WARNING  [2026-12-08 11:22:10,422] [cabfea91f0604978923407f0abb2195c] django.request: Not Found: /health
+[08/Dec/2026 11:22:10] "GET /health HTTP/1.1" 404 1147
+Not Found: /health
+WARNING  [2026-12-08 11:22:40,450] [88f46df2947a4038a801a826d340ea35] django.request: Not Found: /health
+[08/Dec/2026 11:22:40] "GET /health HTTP/1.1" 404 1194
+Not Found: /health
+WARNING  [2026-12-08 11:23:10,470] [1e07e54fc5394d32983061bd30f89f8a] django.request: Not Found: /health
+[08/Dec/2026 11:23:10] "GET /health HTTP/1.1" 404 1201
+Not Found: /health
+WARNING  [2026-12-08 11:23:40,493] [b5f0ec9dc9a64a0ba05015efd60f1b87] django.request: Not Found: /health
+[08/Dec/2026 11:23:40] "GET /health HTTP/1.1" 404 1164
+Not Found: /health
+WARNING  [2026-12-08 11:24:10,506] [0af3729b2c2a48af95e9b2969c09c34d] django.request: Not Found: /health
+[08/Dec/2026 11:24:10] "GET /health HTTP/1.1" 404 1185
+Not Found: /health
+WARNING  [2026-12-08 11:24:40,520] [795d0de83e5e40e3b9219321a8410cbc] django.request: Not Found: /health
+[08/Dec/2026 11:24:40] "GET /health HTTP/1.1" 404 1165
+Not Found: /health
+WARNING  [2026-12-08 11:25:10,535] [33f3655c78fc4bce83770c2958b95a61] django.request: Not Found: /health
+[08/Dec/2026 11:25:10] "GET /health HTTP/1.1" 404 1149
+Not Found: /health
+WARNING  [2026-12-08 11:25:40,561] [014b8348738d4261bc5f503f0b219e8b] django.request: Not Found: /health
+[08/Dec/2026 11:25:40] "GET /health HTTP/1.1" 404 1119
+Not Found: /health
+WARNING  [2026-12-08 11:26:10,593] [348fb5cdc86b44b983fa92faee591b3a] django.request: Not Found: /health
+[08/Dec/2026 11:26:10] "GET /health HTTP/1.1" 404 1131
+Not Found: /health
+WARNING  [2026-12-08 11:26:40,615] [518e4171f4454525a86b1ca76a4b0afb] django.request: Not Found: /health
+[08/Dec/2026 11:26:40] "GET /health HTTP/1.1" 404 1192
+Not Found: /health
+WARNING  [2026-12-08 11:27:10,643] [45fde02d30d34c708ffe058ce2f5bdcc] django.request: Not Found: /health
+[08/Dec/2026 11:27:10] "GET /health HTTP/1.1" 404 1217
+Not Found: /health
+WARNING  [2026-12-08 11:27:40,672] [30e8c9e3d2b0417f9a630579319272d3] django.request: Not Found: /health
+[08/Dec/2026 11:27:40] "GET /health HTTP/1.1" 404 1178
+Not Found: /health
+WARNING  [2026-12-08 11:28:10,701] [d29ce3b3dd4146fba7845e03deb8148c] django.request: Not Found: /health
+[08/Dec/2026 11:28:10] "GET /health HTTP/1.1" 404 1206
+Not Found: /health
+WARNING  [2026-12-08 11:28:40,728] [b7e0c9d3a9a94d1aa2062d7b63ca6d9b] django.request: Not Found: /health
+[08/Dec/2026 11:28:40] "GET /health HTTP/1.1" 404 1178
+Not Found: /health
+WARNING  [2026-12-08 11:29:10,756] [865f1a5c521347cb8b2ab7843b1e22a8] django.request: Not Found: /health
+[08/Dec/2026 11:29:10] "GET /health HTTP/1.1" 404 1205
+Not Found: /health
+WARNING  [2026-12-08 11:29:40,787] [957c5ff47a484fd79ba5f907e57d834c] django.request: Not Found: /health
+[08/Dec/2026 11:29:40] "GET /health HTTP/1.1" 404 1181
+Not Found: /health
+WARNING  [2026-12-08 11:30:10,812] [2f3a57b72feb4ccea4893dfa639fda00] django.request: Not Found: /health
+[08/Dec/2026 11:30:10] "GET /health HTTP/1.1" 404 1199
+Not Found: /health
+WARNING  [2026-12-08 11:30:40,826] [d020077f6c81409597fa5dab3c38132d] django.request: Not Found: /health
+[08/Dec/2026 11:30:40] "GET /health HTTP/1.1" 404 1213
+Not Found: /health
+WARNING  [2026-12-08 11:31:10,839] [92c43d800f024bab8570dd6b777bb24d] django.request: Not Found: /health
+[08/Dec/2026 11:31:10] "GET /health HTTP/1.1" 404 1120
+Not Found: /health
+WARNING  [2026-12-08 11:31:40,852] [df1380998c414cb9a472eca2ff338f77] django.request: Not Found: /health
+[08/Dec/2026 11:31:40] "GET /health HTTP/1.1" 404 1123
+Not Found: /health
+WARNING  [2026-12-08 11:32:10,867] [91c128da63c9440ea235f649f0b10079] django.request: Not Found: /health
+[08/Dec/2026 11:32:10] "GET /health HTTP/1.1" 404 1131
+Not Found: /health
+WARNING  [2026-12-08 11:32:40,889] [7a0337a9b0fb48708594a9c1be5308ab] django.request: Not Found: /health
+[08/Dec/2026 11:32:40] "GET /health HTTP/1.1" 404 1202
